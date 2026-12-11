@@ -1,9 +1,9 @@
 {
   "collected_at": "2026-05-21T21:26:16.568119Z",
   "machine": {
-    "hostname": "Supremes-MacBook-Pro.local",
-    "os_name": "Darwin",
-    "kernel_version": "22.6.0",
+    "hostname": "local",
+    "os_name": "",
+    "kernel_version": "",
     "uptime_secs": 89850
   },
   "cpu": {
